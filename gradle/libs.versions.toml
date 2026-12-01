@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.5.0-RC"
 # Awake Core release the plugin compiles against. Its editor contract is the only API a plugin uses.
-awake = "0.87.4"
+awake = "0.87.5"
 
 [libraries]
 awake-editor-contract = { module = "com.awakekt.awake.editor:contract", version.ref = "awake" }
